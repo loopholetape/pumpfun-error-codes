@@ -1,0 +1,1939 @@
+{
+ "title": "All pump.fun and PumpSwap error codes with their meanings",
+ "interface_commit": "e244b35ba70864c029411e81ed1bbd4dee4d2926",
+ "interface_date": "November 27, 2026",
+ "programs": [
+  {
+   "key": "pump",
+   "name": "Pump",
+   "role": "the bonding curve program",
+   "address": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+   "interface_url": "https://github.com/pump-fun/pump-public-docs/blob/e244b35ba70864c029411e81ed1bbd4dee4d2926/idl/pump.json",
+   "errors": [
+    {
+     "code": 6000,
+     "hex": "0x1770",
+     "name": "NotAuthorized",
+     "message": "The given account is not authorized to execute this instruction.",
+     "meaning": "An account supplied to the instruction did not have permission to run it.",
+     "guide_url": "https://loopholetape.com/errors/pump-6000",
+     "failed_last_day": 10446
+    },
+    {
+     "code": 6001,
+     "hex": "0x1771",
+     "name": "AlreadyInitialized",
+     "message": "The program is already initialized.",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6002,
+     "hex": "0x1772",
+     "name": "TooMuchSolRequired",
+     "message": "slippage: Too much SOL required to buy the given amount of tokens.",
+     "meaning": "Buying the requested number of tokens would cost more than the maximum payment signed by the wallet.",
+     "guide_url": "https://loopholetape.com/errors/pump-6002",
+     "failed_last_day": 570378
+    },
+    {
+     "code": 6003,
+     "hex": "0x1773",
+     "name": "TooLittleSolReceived",
+     "message": "slippage: Too little SOL received to sell the given amount of tokens.",
+     "meaning": "Selling the signed number of tokens would return less after trading fees than the seller agreed to accept.",
+     "guide_url": "https://loopholetape.com/errors/pump-6003",
+     "failed_last_day": 62978
+    },
+    {
+     "code": 6004,
+     "hex": "0x1774",
+     "name": "MintDoesNotMatchBondingCurve",
+     "message": "The mint does not match the bonding curve.",
+     "meaning": "The coin supplied to the instruction does not belong to the launch curve supplied alongside it.",
+     "guide_url": "https://loopholetape.com/errors/0x1774",
+     "failed_last_day": 4790
+    },
+    {
+     "code": 6005,
+     "hex": "0x1775",
+     "name": "BondingCurveComplete",
+     "message": "The bonding curve has completed and liquidity migrated to raydium.",
+     "meaning": "The launch curve has finished selling this coin and no longer accepts trades.",
+     "guide_url": "https://loopholetape.com/errors/pump-6005",
+     "failed_last_day": 4494
+    },
+    {
+     "code": 6006,
+     "hex": "0x1776",
+     "name": "BondingCurveNotComplete",
+     "message": "The bonding curve has not completed.",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 56
+    },
+    {
+     "code": 6007,
+     "hex": "0x1777",
+     "name": "NotInitialized",
+     "message": "The program is not initialized.",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6008,
+     "hex": "0x1778",
+     "name": "WithdrawTooFrequent",
+     "message": "Withdraw too frequent",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6009,
+     "hex": "0x1779",
+     "name": "NewSizeShouldBeGreaterThanCurrentSize",
+     "message": "new_size should be > current_size",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6010,
+     "hex": "0x177a",
+     "name": "AccountTypeNotSupported",
+     "message": "Account type not supported",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 42
+    },
+    {
+     "code": 6011,
+     "hex": "0x177b",
+     "name": "InitialRealTokenReservesShouldBeLessThanTokenTotalSupply",
+     "message": "initial_real_token_reserves should be less than token_total_supply",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6012,
+     "hex": "0x177c",
+     "name": "InitialVirtualTokenReservesShouldBeGreaterThanInitialRealTokenReserves",
+     "message": "initial_virtual_token_reserves should be greater than initial_real_token_reserves",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6013,
+     "hex": "0x177d",
+     "name": "FeeBasisPointsGreaterThanMaximum",
+     "message": "fee_basis_points greater than maximum",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6014,
+     "hex": "0x177e",
+     "name": "AllZerosWithdrawAuthority",
+     "message": "Withdraw authority cannot be set to System Program ID",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6015,
+     "hex": "0x177f",
+     "name": "PoolMigrationFeeShouldBeLessThanFinalRealSolReserves",
+     "message": "pool_migration_fee should be less than final_real_sol_reserves",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6016,
+     "hex": "0x1780",
+     "name": "PoolMigrationFeeShouldBeGreaterThanCreatorFeePlusMaxMigrateFees",
+     "message": "pool_migration_fee should be greater than creator_fee + MAX_MIGRATE_FEES",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6017,
+     "hex": "0x1781",
+     "name": "DisabledWithdraw",
+     "message": "Migrate instruction is disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6018,
+     "hex": "0x1782",
+     "name": "DisabledMigrate",
+     "message": "Migrate instruction is disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6019,
+     "hex": "0x1783",
+     "name": "InvalidCreator",
+     "message": "Invalid creator pubkey",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6020,
+     "hex": "0x1784",
+     "name": "BuyZeroAmount",
+     "message": "Buy zero amount",
+     "meaning": "The token amount written into the buy was zero.",
+     "guide_url": "https://loopholetape.com/errors/zero-amount",
+     "failed_last_day": 897
+    },
+    {
+     "code": 6021,
+     "hex": "0x1785",
+     "name": "NotEnoughTokensToBuy",
+     "message": "Not enough tokens to buy",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 479
+    },
+    {
+     "code": 6022,
+     "hex": "0x1786",
+     "name": "SellZeroAmount",
+     "message": "Sell zero amount",
+     "meaning": "The token amount written into the sale was zero.",
+     "guide_url": "https://loopholetape.com/errors/zero-amount",
+     "failed_last_day": 3089
+    },
+    {
+     "code": 6023,
+     "hex": "0x1787",
+     "name": "NotEnoughTokensToSell",
+     "message": "Not enough tokens to sell",
+     "meaning": "The sale asked for more tokens than the seller had available to sell.",
+     "guide_url": "https://loopholetape.com/errors/pump-6023",
+     "failed_last_day": 25121
+    },
+    {
+     "code": 6024,
+     "hex": "0x1788",
+     "name": "Overflow",
+     "message": "Overflow",
+     "meaning": "A calculation on the launch curve went outside the range of numbers the program can store.",
+     "guide_url": "https://loopholetape.com/errors/overflow",
+     "failed_last_day": 38699
+    },
+    {
+     "code": 6025,
+     "hex": "0x1789",
+     "name": "Truncation",
+     "message": "Truncation",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6026,
+     "hex": "0x178a",
+     "name": "DivisionByZero",
+     "message": "Division by zero",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6027,
+     "hex": "0x178b",
+     "name": "NotEnoughRemainingAccounts",
+     "message": "Not enough remaining accounts",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6028,
+     "hex": "0x178c",
+     "name": "AllFeeRecipientsShouldBeNonZero",
+     "message": "All fee recipients should be non-zero",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6029,
+     "hex": "0x178d",
+     "name": "UnsortedNotUniqueFeeRecipients",
+     "message": "Unsorted or not unique fee recipients",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6030,
+     "hex": "0x178e",
+     "name": "CreatorShouldNotBeZero",
+     "message": "Creator should not be zero",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6031,
+     "hex": "0x178f",
+     "name": "StartTimeInThePast",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6032,
+     "hex": "0x1790",
+     "name": "EndTimeInThePast",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6033,
+     "hex": "0x1791",
+     "name": "EndTimeBeforeStartTime",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6034,
+     "hex": "0x1792",
+     "name": "TimeRangeTooLarge",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6035,
+     "hex": "0x1793",
+     "name": "EndTimeBeforeCurrentDay",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6036,
+     "hex": "0x1794",
+     "name": "SupplyUpdateForFinishedRange",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6037,
+     "hex": "0x1795",
+     "name": "DayIndexAfterEndIndex",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6038,
+     "hex": "0x1796",
+     "name": "DayInActiveRange",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6039,
+     "hex": "0x1797",
+     "name": "InvalidIncentiveMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6040,
+     "hex": "0x1798",
+     "name": "BuyNotEnoughSolToCoverRent",
+     "message": "Buy: Not enough SOL to cover for rent exemption.",
+     "meaning": "This buy leaves too little SOL for the deposit that keeps the account open.",
+     "guide_url": "https://loopholetape.com/errors/insufficient-lamports",
+     "failed_last_day": 0
+    },
+    {
+     "code": 6041,
+     "hex": "0x1799",
+     "name": "BuyNotEnoughSolToCoverFees",
+     "message": "Buy: Not enough SOL to cover for fees.",
+     "meaning": "This buy leaves too little SOL to pay the fees.",
+     "guide_url": "https://loopholetape.com/errors/pumpswap-6039",
+     "failed_last_day": 55
+    },
+    {
+     "code": 6042,
+     "hex": "0x179a",
+     "name": "BuySlippageBelowMinTokensOut",
+     "message": "Slippage: Would buy less tokens than expected min_tokens_out",
+     "meaning": "The buyer fixed the amount to spend, but it would buy fewer tokens than the minimum the wallet signed.",
+     "guide_url": "https://loopholetape.com/errors/pump-6042",
+     "failed_last_day": 2044071
+    },
+    {
+     "code": 6043,
+     "hex": "0x179b",
+     "name": "NameTooLong",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 4
+    },
+    {
+     "code": 6044,
+     "hex": "0x179c",
+     "name": "SymbolTooLong",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 5
+    },
+    {
+     "code": 6045,
+     "hex": "0x179d",
+     "name": "UriTooLong",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6046,
+     "hex": "0x179e",
+     "name": "CreateV2Disabled",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6047,
+     "hex": "0x179f",
+     "name": "CpitializeMayhemFailed",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6048,
+     "hex": "0x17a0",
+     "name": "MayhemModeDisabled",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6049,
+     "hex": "0x17a1",
+     "name": "CreatorMigratedToSharingConfig",
+     "message": "creator has been migrated to sharing config",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6050,
+     "hex": "0x17a2",
+     "name": "UnableToDistributeCreatorVaultMigratedToSharingConfig",
+     "message": "creator_vault has been migrated to sharing config, use pump:distribute_creator_fees instead",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6051,
+     "hex": "0x17a3",
+     "name": "SharingConfigNotActive",
+     "message": "Sharing config is not active",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6052,
+     "hex": "0x17a4",
+     "name": "UnableToDistributeCreatorFeesToExecutableRecipient",
+     "message": "The recipient account is executable, so it cannot receive lamports, remove it from the team first",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6053,
+     "hex": "0x17a5",
+     "name": "BondingCurveAndSharingConfigCreatorMismatch",
+     "message": "Bonding curve creator does not match sharing config",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6054,
+     "hex": "0x17a6",
+     "name": "ShareholdersAndRemainingAccountsMismatch",
+     "message": "Remaining accounts do not match shareholders, make sure to pass exactly the same pubkeys in the same order",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 1
+    },
+    {
+     "code": 6055,
+     "hex": "0x17a7",
+     "name": "InvalidShareBps",
+     "message": "Share bps must be greater than 0",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6056,
+     "hex": "0x17a8",
+     "name": "CashbackNotEnabled",
+     "message": "Cashback is not enabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6057,
+     "hex": "0x17a9",
+     "name": "BuybackFeeRecipientNotAuthorized",
+     "message": "Buyback fee recipient not authorized",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 17
+    },
+    {
+     "code": 6058,
+     "hex": "0x17aa",
+     "name": "AllBuybackFeeRecipientsShouldBeNonZero",
+     "message": null,
+     "meaning": "Every address set to receive buyback fees must be filled in, and at least one was left at zero.",
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6059,
+     "hex": "0x17ab",
+     "name": "NotUniqueBuybackFeeRecipients",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6060,
+     "hex": "0x17ac",
+     "name": "BuybackBasisPointsOutOfRange",
+     "message": "buyback_basis_points must be <= 10_000",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6061,
+     "hex": "0x17ad",
+     "name": "WrongBuybackFeeRecipientsCount",
+     "message": "buyback fee recipients require exactly 8 remaining accounts (or none)",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6062,
+     "hex": "0x17ae",
+     "name": "BuybackFeeRecipientMissing",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 1
+    },
+    {
+     "code": 6063,
+     "hex": "0x17af",
+     "name": "UnsupportedQuoteMint",
+     "message": "Unsupported quote mint",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 324
+    },
+    {
+     "code": 6064,
+     "hex": "0x17b0",
+     "name": "InvalidQuoteTokenProgram",
+     "message": "Create v2: quote token program must be SPL Token or Token-2022",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6065,
+     "hex": "0x17b1",
+     "name": "InvalidAssociatedQuoteBondingCurve",
+     "message": "Create v2: associated quote bonding curve address does not match derivation",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6066,
+     "hex": "0x17b2",
+     "name": "QuoteMintWhitelistFull",
+     "message": "Quote mint whitelist is full",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6067,
+     "hex": "0x17b3",
+     "name": "QuoteMintAlreadyWhitelisted",
+     "message": "Quote mint is already whitelisted",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6068,
+     "hex": "0x17b4",
+     "name": "QuoteMintNotWhitelisted",
+     "message": "Quote mint is not in the whitelist",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6069,
+     "hex": "0x17b5",
+     "name": "QuoteMintNotEligibleForWhitelist",
+     "message": "Quote mint cannot be added or removed via whitelist (default or native SOL mint)",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6070,
+     "hex": "0x17b6",
+     "name": "UnableToDistributeCreatorFeesToUninitializedAccount",
+     "message": "Unable to distribute creator fees to uninitialized account",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6071,
+     "hex": "0x17b7",
+     "name": "MayhemModeQuoteMintNotAllowed",
+     "message": "Mayhem mode quote mint not allowed",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6072,
+     "hex": "0x17b8",
+     "name": "MissingCashbackAccounts",
+     "message": "Cashback trade is missing the required remaining accounts",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6073,
+     "hex": "0x17b9",
+     "name": "InvalidCashbackAccumulator",
+     "message": "Cashback user_volume_accumulator account is invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 2664
+    },
+    {
+     "code": 6074,
+     "hex": "0x17ba",
+     "name": "InvalidBondingCurveV2",
+     "message": "bonding_curve_v2 remaining account is missing or invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 18
+    },
+    {
+     "code": 6075,
+     "hex": "0x17bb",
+     "name": "InvalidQuoteControl",
+     "message": "quote_control remaining account does not match derivation or is uninitialized",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6076,
+     "hex": "0x17bc",
+     "name": "InvalidCashbackRecipient",
+     "message": "Cashback recipient token account is not owned by user",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6077,
+     "hex": "0x17bd",
+     "name": "CreatorFeeNotConfigurable",
+     "message": "Configurable creator fees are disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6078,
+     "hex": "0x17be",
+     "name": "CreatorFeeBpsOutOfRange",
+     "message": "Creator fee basis points must be between the configured minimum (at least 1) and the configured maximum",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6079,
+     "hex": "0x17bf",
+     "name": "CreatorFeeNotEditable",
+     "message": "Creator fee is not editable for this bonding curve",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6080,
+     "hex": "0x17c0",
+     "name": "CreatorFeeNotAllowedForCashbackCoin",
+     "message": "Creator fee cannot be configured for a cashback coin",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6081,
+     "hex": "0x17c1",
+     "name": "BondingCurveAlreadyMigrated",
+     "message": "Bonding curve has already migrated",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6082,
+     "hex": "0x17c2",
+     "name": "CashbackDeprecated",
+     "message": "Cashback coins can no longer be created",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6083,
+     "hex": "0x17c3",
+     "name": "HolderRewardCreatorImmutable",
+     "message": "The creator of a holder-reward coin cannot be changed",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6084,
+     "hex": "0x17c4",
+     "name": "HolderRewardDisabled",
+     "message": "Holder-reward coins are disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6085,
+     "hex": "0x17c5",
+     "name": "HolderRewardRecipientsMismatch",
+     "message": "Holder-reward amounts and recipient accounts do not match",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6086,
+     "hex": "0x17c6",
+     "name": "HolderRewardsRentFloor",
+     "message": "The holder-rewards PDA cannot be left below its rent-exempt minimum",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 635
+    },
+    {
+     "code": 6087,
+     "hex": "0x17c7",
+     "name": "HolderRewardTokenAccountMissing",
+     "message": "A holder-rewards token account is required on a token quote",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6088,
+     "hex": "0x17c8",
+     "name": "CtoNotAllowedForMayhemCoin",
+     "message": "CTO is not allowed on a mayhem-mode coin",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6089,
+     "hex": "0x17c9",
+     "name": "CtoNewCreatorRequired",
+     "message": "new_creator is required unless converting to holder rewards",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6090,
+     "hex": "0x17ca",
+     "name": "CtoNewCreatorNotAllowed",
+     "message": "new_creator must be omitted when converting to holder rewards",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6091,
+     "hex": "0x17cb",
+     "name": "CreatorFeeNotConfigurableForQuote",
+     "message": "Creator fee is not configurable on a SOL or whitelisted quote; the fee schedule applies",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6092,
+     "hex": "0x17cc",
+     "name": "CtoCreatorAccountNotWritable",
+     "message": "current_creator must be passed writable so the outgoing creator can be paid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6093,
+     "hex": "0x17cd",
+     "name": "CtoSharedVaultFrozen",
+     "message": "A frozen sharing-config vault account holds a balance; thaw it before the holder conversion",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6094,
+     "hex": "0x17ce",
+     "name": "CashbackCoinNotSupported",
+     "message": "v3 trades do not support cashback coins; use the v2 instructions",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 24
+    },
+    {
+     "code": 6095,
+     "hex": "0x17cf",
+     "name": "CreatorFeesNotSwept",
+     "message": "creator_fee must be swept before the creator changes or the vault is distributed",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 3
+    },
+    {
+     "code": 6096,
+     "hex": "0x17d0",
+     "name": "FeeTiersEmpty",
+     "message": "The fee config tier table is empty",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6097,
+     "hex": "0x17d1",
+     "name": "FeeConfigTooShort",
+     "message": "The fee config account is shorter than its initialize size",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6098,
+     "hex": "0x17d2",
+     "name": "MultiHopDiscontinuousPath",
+     "message": "multi-hop: a hop's input mint is neither side of its bonding curve",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6099,
+     "hex": "0x17d3",
+     "name": "InvalidQuoteBondingCurve",
+     "message": "Quote bonding curve remaining account does not match derivation or is uninitialized",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6100,
+     "hex": "0x17d4",
+     "name": "QuoteBondingCurveNotEligible",
+     "message": "Quote bonding curve is not eligible as a quote: mayhem mode, or the chain's depth-0 root is quoted in a mint no list admits",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6101,
+     "hex": "0x17d5",
+     "name": "QuotePoolAccountsRequired",
+     "message": "A quote-chain bonding curve has migrated: its pool and vault remaining accounts are required",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6102,
+     "hex": "0x17d6",
+     "name": "QuotePoolNotFound",
+     "message": "Quote pool remaining account is not an initialized pump-amm pool",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6103,
+     "hex": "0x17d7",
+     "name": "InvalidQuotePool",
+     "message": "Quote pool or vault remaining accounts do not match derivation or are invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6104,
+     "hex": "0x17d8",
+     "name": "QuoteReservesOutOfRange",
+     "message": "Derived quote reserves are zero",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6105,
+     "hex": "0x17d9",
+     "name": "CurveDepthExceeded",
+     "message": "The new curve's depth (quote coin depth plus one) exceeds Global.max_curve_depth or the program's cap of 5",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6106,
+     "hex": "0x17da",
+     "name": "MultiHopHopFeesMismatch",
+     "message": "multi-hop: hop_fees must carry one flag byte per curve hop using only the protocol and creator bits",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6107,
+     "hex": "0x17db",
+     "name": "QuoteCurveAwaitingMigration",
+     "message": "A quote-chain coin's curve is complete but not yet migrated; retry once migrate_v2 creates its pool",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6108,
+     "hex": "0x17dc",
+     "name": "MultiHopMayhemCurveNotSupported",
+     "message": "multi-hop: mayhem-mode curves are not routable; use the v2 instructions",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6109,
+     "hex": "0x17dd",
+     "name": "QuoteChainAccountsRequired",
+     "message": "The quote coin is nested: a bonding curve remaining account is required for every coin on its quote chain down to the depth-0 root",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6110,
+     "hex": "0x17de",
+     "name": "QuoteMintNotWritable",
+     "message": "quote_mint must be writable for a quote with a Token-2022 transfer fee: its withheld fees are harvested to the mint",
+     "meaning": "The payment coin charges a transfer fee and its mint, which identifies the coin, must be writable to collect the withheld fees.",
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6111,
+     "hex": "0x17df",
+     "name": "CreatorFeeRangeInvalid",
+     "message": "min_configurable_creator_fee_bps must not exceed max_configurable_creator_fee_bps",
+     "meaning": "The configured minimum creator fee exceeded the configured maximum.",
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6112,
+     "hex": "0x17e0",
+     "name": "Block0TaxBpsOutOfRange",
+     "message": "block0_tax_bps must not exceed 10000",
+     "meaning": "The creation-slot tax rate exceeded 10,000 basis points, which is 100 percent.",
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6113,
+     "hex": "0x17e1",
+     "name": "MultiHopBlock0TaxLegRequired",
+     "message": "multi-hop: a curve in its creation slot only routes on the leg that charges the protocol fee, unless the creator trades",
+     "meaning": "The route included a curve that owed the creation-slot tax and selected another step to pay the protocol fee.",
+     "guide_url": null,
+     "failed_last_day": 0
+    }
+   ]
+  },
+  {
+   "key": "pumpswap",
+   "name": "PumpSwap",
+   "role": "the pool program",
+   "address": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+   "interface_url": "https://github.com/pump-fun/pump-public-docs/blob/e244b35ba70864c029411e81ed1bbd4dee4d2926/idl/pump_amm.json",
+   "errors": [
+    {
+     "code": 6000,
+     "hex": "0x1770",
+     "name": "FeeBasisPointsExceedsMaximum",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6001,
+     "hex": "0x1771",
+     "name": "ZeroBaseAmount",
+     "message": null,
+     "meaning": "The trade had a zero amount of the pool’s base coin.",
+     "guide_url": "https://loopholetape.com/errors/zero-amount",
+     "failed_last_day": 736
+    },
+    {
+     "code": 6002,
+     "hex": "0x1772",
+     "name": "ZeroQuoteAmount",
+     "message": null,
+     "meaning": "The trade had a zero amount of the pool’s payment coin.",
+     "guide_url": "https://loopholetape.com/errors/zero-amount",
+     "failed_last_day": 77
+    },
+    {
+     "code": 6003,
+     "hex": "0x1773",
+     "name": "TooLittlePoolTokenLiquidity",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6004,
+     "hex": "0x1774",
+     "name": "ExceededSlippage",
+     "message": null,
+     "meaning": "The pool trade would cross the price limit set by the buyer or seller.",
+     "guide_url": "https://loopholetape.com/errors/0x1774",
+     "failed_last_day": 1613576
+    },
+    {
+     "code": 6005,
+     "hex": "0x1775",
+     "name": "InvalidAdmin",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6006,
+     "hex": "0x1776",
+     "name": "UnsupportedBaseMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6007,
+     "hex": "0x1777",
+     "name": "UnsupportedQuoteMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6008,
+     "hex": "0x1778",
+     "name": "InvalidBaseMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 10
+    },
+    {
+     "code": 6009,
+     "hex": "0x1779",
+     "name": "InvalidQuoteMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6010,
+     "hex": "0x177a",
+     "name": "InvalidLpMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6011,
+     "hex": "0x177b",
+     "name": "AllProtocolFeeRecipientsShouldBeNonZero",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6012,
+     "hex": "0x177c",
+     "name": "UnsortedNotUniqueProtocolFeeRecipients",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6013,
+     "hex": "0x177d",
+     "name": "InvalidProtocolFeeRecipient",
+     "message": null,
+     "meaning": "The address supplied to receive the protocol fee was not a valid recipient for this pool trade.",
+     "guide_url": "https://loopholetape.com/errors/pumpswap-6013",
+     "failed_last_day": 93279
+    },
+    {
+     "code": 6014,
+     "hex": "0x177e",
+     "name": "InvalidPoolBaseTokenAccount",
+     "message": null,
+     "meaning": "The pool rejected the account supplied to hold its base tokens.",
+     "guide_url": "https://loopholetape.com/errors/pumpswap-6014",
+     "failed_last_day": 5847
+    },
+    {
+     "code": 6015,
+     "hex": "0x177f",
+     "name": "InvalidPoolQuoteTokenAccount",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6016,
+     "hex": "0x1780",
+     "name": "BuyMoreBaseAmountThanPoolReserves",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 44
+    },
+    {
+     "code": 6017,
+     "hex": "0x1781",
+     "name": "DisabledCreatePool",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6018,
+     "hex": "0x1782",
+     "name": "DisabledDeposit",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6019,
+     "hex": "0x1783",
+     "name": "DisabledWithdraw",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6020,
+     "hex": "0x1784",
+     "name": "DisabledBuy",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6021,
+     "hex": "0x1785",
+     "name": "DisabledSell",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6022,
+     "hex": "0x1786",
+     "name": "SameMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6023,
+     "hex": "0x1787",
+     "name": "Overflow",
+     "message": null,
+     "meaning": "A calculation in the trading pool went outside the range of numbers the program can store.",
+     "guide_url": "https://loopholetape.com/errors/overflow",
+     "failed_last_day": 191
+    },
+    {
+     "code": 6024,
+     "hex": "0x1788",
+     "name": "Truncation",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 4
+    },
+    {
+     "code": 6025,
+     "hex": "0x1789",
+     "name": "DivisionByZero",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 1
+    },
+    {
+     "code": 6026,
+     "hex": "0x178a",
+     "name": "NewSizeLessThanCurrentSize",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6027,
+     "hex": "0x178b",
+     "name": "AccountTypeNotSupported",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 314
+    },
+    {
+     "code": 6028,
+     "hex": "0x178c",
+     "name": "OnlyCanonicalPumpPoolsCanHaveCoinCreator",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6029,
+     "hex": "0x178d",
+     "name": "InvalidAdminSetCoinCreatorAuthority",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6030,
+     "hex": "0x178e",
+     "name": "StartTimeInThePast",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6031,
+     "hex": "0x178f",
+     "name": "EndTimeInThePast",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6032,
+     "hex": "0x1790",
+     "name": "EndTimeBeforeStartTime",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6033,
+     "hex": "0x1791",
+     "name": "TimeRangeTooLarge",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6034,
+     "hex": "0x1792",
+     "name": "EndTimeBeforeCurrentDay",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6035,
+     "hex": "0x1793",
+     "name": "SupplyUpdateForFinishedRange",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6036,
+     "hex": "0x1794",
+     "name": "DayIndexAfterEndIndex",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6037,
+     "hex": "0x1795",
+     "name": "DayInActiveRange",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6038,
+     "hex": "0x1796",
+     "name": "InvalidIncentiveMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6039,
+     "hex": "0x1797",
+     "name": "BuyNotEnoughQuoteTokensToCoverFees",
+     "message": "buy: Not enough quote tokens to cover for fees.",
+     "meaning": "The amount offered in the payment coin was too small to cover the trading fees.",
+     "guide_url": "https://loopholetape.com/errors/pumpswap-6039",
+     "failed_last_day": 5395
+    },
+    {
+     "code": 6040,
+     "hex": "0x1798",
+     "name": "BuySlippageBelowMinBaseAmountOut",
+     "message": "buy: slippage - would buy less tokens than expected min_base_amount_out",
+     "meaning": "The payment would buy fewer tokens than the minimum in the signed buy.",
+     "guide_url": "https://loopholetape.com/errors/pumpswap-6040",
+     "failed_last_day": 2167612
+    },
+    {
+     "code": 6041,
+     "hex": "0x1799",
+     "name": "MayhemModeDisabled",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6042,
+     "hex": "0x179a",
+     "name": "OnlyPumpPoolsMayhemMode",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6043,
+     "hex": "0x179b",
+     "name": "MayhemModeInDesiredState",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6044,
+     "hex": "0x179c",
+     "name": "NotEnoughRemainingAccounts",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6045,
+     "hex": "0x179d",
+     "name": "InvalidSharingConfigBaseMint",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6046,
+     "hex": "0x179e",
+     "name": "InvalidSharingConfigCoinCreator",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6047,
+     "hex": "0x179f",
+     "name": "CoinCreatorMigratedToSharingConfig",
+     "message": "coin creator has been migrated to sharing config",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6048,
+     "hex": "0x17a0",
+     "name": "CreatorVaultMigratedToSharingConfig",
+     "message": "creator_vault has been migrated to sharing config, use pump:distribute_creator_fees instead",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6049,
+     "hex": "0x17a1",
+     "name": "CashbackNotEnabled",
+     "message": "Cashback is disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6050,
+     "hex": "0x17a2",
+     "name": "OnlyPumpPoolsCashback",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6051,
+     "hex": "0x17a3",
+     "name": "CashbackNotInDesiredState",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6052,
+     "hex": "0x17a4",
+     "name": "TokensInVaultLessThanCashbackEarned",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6053,
+     "hex": "0x17a5",
+     "name": "BuybackFeeRecipientNotAuthorized",
+     "message": "Buyback fee recipient not authorized",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 844
+    },
+    {
+     "code": 6054,
+     "hex": "0x17a6",
+     "name": "AllBuybackFeeRecipientsShouldBeNonZero",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6055,
+     "hex": "0x17a7",
+     "name": "NotUniqueBuybackFeeRecipients",
+     "message": null,
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6056,
+     "hex": "0x17a8",
+     "name": "BuybackBasisPointsOutOfRange",
+     "message": "buyback_basis_points must be <= 10_000",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6057,
+     "hex": "0x17a9",
+     "name": "WrongBuybackFeeRecipientsCount",
+     "message": "buyback fee recipients require exactly 8 remaining accounts (or none)",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6058,
+     "hex": "0x17aa",
+     "name": "BuybackFeeRecipientMissing",
+     "message": null,
+     "meaning": "The pool instruction is missing a required account that receives buyback fees.",
+     "guide_url": null,
+     "failed_last_day": 1
+    },
+    {
+     "code": 6059,
+     "hex": "0x17ab",
+     "name": "MissingCashbackAccounts",
+     "message": "Cashback trade is missing the required remaining accounts",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6060,
+     "hex": "0x17ac",
+     "name": "InvalidCashbackAccumulator",
+     "message": "Cashback user_volume_accumulator account is invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6061,
+     "hex": "0x17ad",
+     "name": "InvalidCashbackAccumulatorAta",
+     "message": "Cashback user_volume_accumulator ATA is missing or invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 5
+    },
+    {
+     "code": 6062,
+     "hex": "0x17ae",
+     "name": "InvalidPoolV2",
+     "message": "pool_v2 remaining account is missing or invalid",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 163
+    },
+    {
+     "code": 6063,
+     "hex": "0x17af",
+     "name": "InsufficientRealQuoteReserves",
+     "message": "BOOST: sell output exceeds the real quote vault. effective = real + virtual is pricing-only; payout is capped at real_vault, so quote min(out, real_vault)",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 2
+    },
+    {
+     "code": 6064,
+     "hex": "0x17b0",
+     "name": "BoostPoolLiquidityUnsupported",
+     "message": "BOOST: deposit/withdraw don't apply to boost pools",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6065,
+     "hex": "0x17b1",
+     "name": "PoolCannotBoost",
+     "message": "BOOST: pool cannot be boosted (no virtual reserves)",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6066,
+     "hex": "0x17b2",
+     "name": "BoostDisabled",
+     "message": "BOOST: boost is disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6067,
+     "hex": "0x17b3",
+     "name": "SeedLockViolation",
+     "message": "BOOST: lp_supply must never drop below the circulating LP mint supply",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6068,
+     "hex": "0x17b4",
+     "name": "CreatorFeeNotConfigurable",
+     "message": "Configurable creator fee is disabled",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6069,
+     "hex": "0x17b5",
+     "name": "CreatorFeeBpsOutOfRange",
+     "message": "Creator fee basis points must be between 1 and the configured maximum",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6070,
+     "hex": "0x17b6",
+     "name": "CreatorFeeNotEditable",
+     "message": "Creator fee is not editable for this pool",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6071,
+     "hex": "0x17b7",
+     "name": "CreatorFeeNotAllowedForCashbackCoin",
+     "message": "Cashback coins cannot have a creator fee",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6072,
+     "hex": "0x17b8",
+     "name": "SharingConfigNotActive",
+     "message": "Sharing config is not active",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6073,
+     "hex": "0x17b9",
+     "name": "NotAuthorized",
+     "message": "Not authorized",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6074,
+     "hex": "0x17ba",
+     "name": "HolderRewardCreatorImmutable",
+     "message": "The coin creator of a holder-reward pool cannot be changed",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6075,
+     "hex": "0x17bb",
+     "name": "CtoNotAllowedForMayhemPool",
+     "message": "CTO is not allowed on a mayhem-mode pool",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6076,
+     "hex": "0x17bc",
+     "name": "InvalidHolderRewardCoinCreator",
+     "message": "A holder-reward pool's coin creator must be the holder-rewards PDA",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6077,
+     "hex": "0x17bd",
+     "name": "CreatorFeeNotConfigurableForQuote",
+     "message": "Creator fee is not configurable on a SOL or USDC quote; the fee schedule applies",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6078,
+     "hex": "0x17be",
+     "name": "OnlyPumpPools",
+     "message": "Only canonical pump pools are supported by this instruction",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6079,
+     "hex": "0x17bf",
+     "name": "CashbackCoinNotSupported",
+     "message": "v2 trades do not support cashback coins; use the v1 instructions",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 3977
+    },
+    {
+     "code": 6080,
+     "hex": "0x17c0",
+     "name": "MayhemPoolNotSupported",
+     "message": "v2 trades do not support mayhem-mode pools; use the v1 instructions",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6081,
+     "hex": "0x17c1",
+     "name": "CreatorFeesNotSwept",
+     "message": "creator_fees must be swept before the coin creator changes",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6082,
+     "hex": "0x17c2",
+     "name": "FeeTiersEmpty",
+     "message": "The fee config tier table is empty",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6083,
+     "hex": "0x17c3",
+     "name": "FeeConfigTooShort",
+     "message": "The fee config account is shorter than its initialize size",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6084,
+     "hex": "0x17c4",
+     "name": "MultiHopDiscontinuousPath",
+     "message": "multi-hop: a hop's input mint is neither side of its pool or curve, or the route does not end in user_out_token_account's mint",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6085,
+     "hex": "0x17c5",
+     "name": "MultiHopCurveRunMismatch",
+     "message": "multi-hop: the balances around the bonding-curve hops do not match the amounts pump reported",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6086,
+     "hex": "0x17c6",
+     "name": "MultiHopMixedDirection",
+     "message": "multi-hop: every hop must trade in the same direction, all buys or all sells",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    },
+    {
+     "code": 6087,
+     "hex": "0x17c7",
+     "name": "SelfTransferNotAllowed",
+     "message": "A transfer's source is its destination and the signer does not own it",
+     "meaning": null,
+     "guide_url": null,
+     "failed_last_day": 0
+    }
+   ]
+  }
+ ],
+ "outside": [
+  {
+   "origin": "the Anchor framework inside either program",
+   "programs": [
+    "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+    "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+   ],
+   "code": 3012,
+   "hex": "0xbc4",
+   "name": "AccountNotInitialized",
+   "meaning": "The instruction required an account that had not yet been set up.",
+   "guide_url": "https://loopholetape.com/errors/anchor-3012",
+   "source": "https://github.com/coral-xyz/anchor/blob/47284f8f0b9844c6b83234aa90f556bad00e12ed/lang/src/error.rs#L241-L243",
+   "failed_last_day": 127103
+  },
+  {
+   "origin": "the Anchor framework inside either program",
+   "programs": [
+    "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+    "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+   ],
+   "code": 2006,
+   "hex": "0x7d6",
+   "name": "ConstraintSeeds",
+   "meaning": "An account address did not match the address the program expected.",
+   "guide_url": "https://loopholetape.com/errors/anchor-2006",
+   "source": "https://github.com/coral-xyz/anchor/blob/47284f8f0b9844c6b83234aa90f556bad00e12ed/lang/src/error.rs#L72-L74",
+   "failed_last_day": 6315
+  },
+  {
+   "origin": "Solana’s System Program",
+   "programs": [
+    "11111111111111111111111111111111"
+   ],
+   "code": 1,
+   "hex": "0x1",
+   "name": "ResultWithNegativeLamports",
+   "meaning": "The account funding this transfer held less SOL than the transfer required.",
+   "guide_url": "https://loopholetape.com/errors/insufficient-lamports",
+   "source": "https://github.com/anza-xyz/agave/blob/e567ad05098bcfcfd68e7b82ee26adfcb91a8630/programs/system/src/system_processor.rs",
+   "failed_last_day": 70298
+  },
+  {
+   "origin": "Solana’s System Program",
+   "programs": [
+    "11111111111111111111111111111111"
+   ],
+   "code": 0,
+   "hex": "0x0",
+   "name": "AccountAlreadyInUse",
+   "meaning": "The destination account was already in use when the program tried to create it or allocate space for it.",
+   "guide_url": "https://loopholetape.com/errors/system-0",
+   "source": "https://github.com/anza-xyz/agave/blob/e567ad05098bcfcfd68e7b82ee26adfcb91a8630/programs/system/src/system_processor.rs",
+   "failed_last_day": 68983
+  },
+  {
+   "origin": "Solana’s runtime",
+   "programs": [
+    "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+    "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+   ],
+   "code": null,
+   "hex": null,
+   "name": "ComputationalBudgetExceeded",
+   "meaning": "A runtime operation needed more compute units than the transaction had left.",
+   "guide_url": "https://loopholetape.com/errors/compute-units",
+   "source": "https://github.com/anza-xyz/agave/blob/16de8b75ebcd57022409b422de557dd37b1de8db/sdk/program/src/instruction.rs#L193-L206",
+   "failed_last_day": 25987
+  },
+  {
+   "origin": "Solana’s runtime",
+   "programs": [
+    "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+    "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+   ],
+   "code": null,
+   "hex": null,
+   "name": "ProgramFailedToComplete",
+   "meaning": "The program stopped before it finished, and its failure log gives the reason when one is available.",
+   "guide_url": "https://loopholetape.com/errors/compute-units",
+   "source": "https://github.com/anza-xyz/agave/blob/16de8b75ebcd57022409b422de557dd37b1de8db/sdk/program/src/instruction.rs#L193-L206",
+   "failed_last_day": 17564
+  }
+ ],
+ "decoder_url": "https://loopholetape.com/errors",
+ "json_url": "https://loopholetape.com/errors/codes.json",
+ "live_url": "https://loopholetape.com/errors/live.json",
+ "repository": "https://github.com/loopholetape/pumpfun-error-codes",
+ "last_day": {
+  "start": "2026-12-01 19:07:00 UTC",
+  "end": "2026-12-02 19:07:00 UTC",
+  "status": "partial",
+  "failed_with_a_listed_code": 6661369,
+  "codes_seen": 44,
+  "codes_listed": 202
+ }
+}
