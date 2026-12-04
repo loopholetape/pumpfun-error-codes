@@ -15,15 +15,17 @@
      "hex": "0x1770",
      "name": "NotAuthorized",
      "message": "The given account is not authorized to execute this instruction.",
+     "page_url": "https://loopholetape.com/errors/pump-6000",
      "meaning": "An account supplied to the instruction did not have permission to run it.",
      "guide_url": "https://loopholetape.com/errors/pump-6000",
-     "failed_last_day": 10446
+     "failed_last_day": 2448
     },
     {
      "code": 6001,
      "hex": "0x1771",
      "name": "AlreadyInitialized",
      "message": "The program is already initialized.",
+     "page_url": "https://loopholetape.com/errors/pump-6001",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -33,51 +35,57 @@
      "hex": "0x1772",
      "name": "TooMuchSolRequired",
      "message": "slippage: Too much SOL required to buy the given amount of tokens.",
+     "page_url": "https://loopholetape.com/errors/pump-6002",
      "meaning": "Buying the requested number of tokens would cost more than the maximum payment signed by the wallet.",
      "guide_url": "https://loopholetape.com/errors/pump-6002",
-     "failed_last_day": 570378
+     "failed_last_day": 405929
     },
     {
      "code": 6003,
      "hex": "0x1773",
      "name": "TooLittleSolReceived",
      "message": "slippage: Too little SOL received to sell the given amount of tokens.",
+     "page_url": "https://loopholetape.com/errors/pump-6003",
      "meaning": "Selling the signed number of tokens would return less after trading fees than the seller agreed to accept.",
      "guide_url": "https://loopholetape.com/errors/pump-6003",
-     "failed_last_day": 62978
+     "failed_last_day": 35875
     },
     {
      "code": 6004,
      "hex": "0x1774",
      "name": "MintDoesNotMatchBondingCurve",
      "message": "The mint does not match the bonding curve.",
+     "page_url": "https://loopholetape.com/errors/pump-6004",
      "meaning": "The coin supplied to the instruction does not belong to the launch curve supplied alongside it.",
      "guide_url": "https://loopholetape.com/errors/0x1774",
-     "failed_last_day": 4790
+     "failed_last_day": 875
     },
     {
      "code": 6005,
      "hex": "0x1775",
      "name": "BondingCurveComplete",
      "message": "The bonding curve has completed and liquidity migrated to raydium.",
+     "page_url": "https://loopholetape.com/errors/pump-6005",
      "meaning": "The launch curve has finished selling this coin and no longer accepts trades.",
      "guide_url": "https://loopholetape.com/errors/pump-6005",
-     "failed_last_day": 4494
+     "failed_last_day": 5018
     },
     {
      "code": 6006,
      "hex": "0x1776",
      "name": "BondingCurveNotComplete",
      "message": "The bonding curve has not completed.",
+     "page_url": "https://loopholetape.com/errors/pump-6006",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 56
+     "failed_last_day": 313
     },
     {
      "code": 6007,
      "hex": "0x1777",
      "name": "NotInitialized",
      "message": "The program is not initialized.",
+     "page_url": "https://loopholetape.com/errors/pump-6007",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -87,6 +95,7 @@
      "hex": "0x1778",
      "name": "WithdrawTooFrequent",
      "message": "Withdraw too frequent",
+     "page_url": "https://loopholetape.com/errors/pump-6008",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -96,6 +105,7 @@
      "hex": "0x1779",
      "name": "NewSizeShouldBeGreaterThanCurrentSize",
      "message": "new_size should be > current_size",
+     "page_url": "https://loopholetape.com/errors/pump-6009",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -105,15 +115,17 @@
      "hex": "0x177a",
      "name": "AccountTypeNotSupported",
      "message": "Account type not supported",
+     "page_url": "https://loopholetape.com/errors/pump-6010",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 42
+     "failed_last_day": 21
     },
     {
      "code": 6011,
      "hex": "0x177b",
      "name": "InitialRealTokenReservesShouldBeLessThanTokenTotalSupply",
      "message": "initial_real_token_reserves should be less than token_total_supply",
+     "page_url": "https://loopholetape.com/errors/pump-6011",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -123,6 +135,7 @@
      "hex": "0x177c",
      "name": "InitialVirtualTokenReservesShouldBeGreaterThanInitialRealTokenReserves",
      "message": "initial_virtual_token_reserves should be greater than initial_real_token_reserves",
+     "page_url": "https://loopholetape.com/errors/pump-6012",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -132,6 +145,7 @@
      "hex": "0x177d",
      "name": "FeeBasisPointsGreaterThanMaximum",
      "message": "fee_basis_points greater than maximum",
+     "page_url": "https://loopholetape.com/errors/pump-6013",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -141,6 +155,7 @@
      "hex": "0x177e",
      "name": "AllZerosWithdrawAuthority",
      "message": "Withdraw authority cannot be set to System Program ID",
+     "page_url": "https://loopholetape.com/errors/pump-6014",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -150,6 +165,7 @@
      "hex": "0x177f",
      "name": "PoolMigrationFeeShouldBeLessThanFinalRealSolReserves",
      "message": "pool_migration_fee should be less than final_real_sol_reserves",
+     "page_url": "https://loopholetape.com/errors/pump-6015",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -159,6 +175,7 @@
      "hex": "0x1780",
      "name": "PoolMigrationFeeShouldBeGreaterThanCreatorFeePlusMaxMigrateFees",
      "message": "pool_migration_fee should be greater than creator_fee + MAX_MIGRATE_FEES",
+     "page_url": "https://loopholetape.com/errors/pump-6016",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -168,6 +185,7 @@
      "hex": "0x1781",
      "name": "DisabledWithdraw",
      "message": "Migrate instruction is disabled",
+     "page_url": "https://loopholetape.com/errors/pump-6017",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -177,6 +195,7 @@
      "hex": "0x1782",
      "name": "DisabledMigrate",
      "message": "Migrate instruction is disabled",
+     "page_url": "https://loopholetape.com/errors/pump-6018",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -186,6 +205,7 @@
      "hex": "0x1783",
      "name": "InvalidCreator",
      "message": "Invalid creator pubkey",
+     "page_url": "https://loopholetape.com/errors/pump-6019",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -195,51 +215,57 @@
      "hex": "0x1784",
      "name": "BuyZeroAmount",
      "message": "Buy zero amount",
+     "page_url": "https://loopholetape.com/errors/pump-6020",
      "meaning": "The token amount written into the buy was zero.",
      "guide_url": "https://loopholetape.com/errors/zero-amount",
-     "failed_last_day": 897
+     "failed_last_day": 1370
     },
     {
      "code": 6021,
      "hex": "0x1785",
      "name": "NotEnoughTokensToBuy",
      "message": "Not enough tokens to buy",
+     "page_url": "https://loopholetape.com/errors/pump-6021",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 479
+     "failed_last_day": 6586
     },
     {
      "code": 6022,
      "hex": "0x1786",
      "name": "SellZeroAmount",
      "message": "Sell zero amount",
+     "page_url": "https://loopholetape.com/errors/pump-6022",
      "meaning": "The token amount written into the sale was zero.",
      "guide_url": "https://loopholetape.com/errors/zero-amount",
-     "failed_last_day": 3089
+     "failed_last_day": 1526
     },
     {
      "code": 6023,
      "hex": "0x1787",
      "name": "NotEnoughTokensToSell",
      "message": "Not enough tokens to sell",
+     "page_url": "https://loopholetape.com/errors/pump-6023",
      "meaning": "The sale asked for more tokens than the seller had available to sell.",
      "guide_url": "https://loopholetape.com/errors/pump-6023",
-     "failed_last_day": 25121
+     "failed_last_day": 21339
     },
     {
      "code": 6024,
      "hex": "0x1788",
      "name": "Overflow",
      "message": "Overflow",
+     "page_url": "https://loopholetape.com/errors/pump-6024",
      "meaning": "A calculation on the launch curve went outside the range of numbers the program can store.",
      "guide_url": "https://loopholetape.com/errors/overflow",
-     "failed_last_day": 38699
+     "failed_last_day": 40083
     },
     {
      "code": 6025,
      "hex": "0x1789",
      "name": "Truncation",
      "message": "Truncation",
+     "page_url": "https://loopholetape.com/errors/pump-6025",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -249,6 +275,7 @@
      "hex": "0x178a",
      "name": "DivisionByZero",
      "message": "Division by zero",
+     "page_url": "https://loopholetape.com/errors/pump-6026",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -258,6 +285,7 @@
      "hex": "0x178b",
      "name": "NotEnoughRemainingAccounts",
      "message": "Not enough remaining accounts",
+     "page_url": "https://loopholetape.com/errors/pump-6027",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -267,6 +295,7 @@
      "hex": "0x178c",
      "name": "AllFeeRecipientsShouldBeNonZero",
      "message": "All fee recipients should be non-zero",
+     "page_url": "https://loopholetape.com/errors/pump-6028",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -276,6 +305,7 @@
      "hex": "0x178d",
      "name": "UnsortedNotUniqueFeeRecipients",
      "message": "Unsorted or not unique fee recipients",
+     "page_url": "https://loopholetape.com/errors/pump-6029",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -285,6 +315,7 @@
      "hex": "0x178e",
      "name": "CreatorShouldNotBeZero",
      "message": "Creator should not be zero",
+     "page_url": "https://loopholetape.com/errors/pump-6030",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -294,6 +325,7 @@
      "hex": "0x178f",
      "name": "StartTimeInThePast",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6031",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -303,6 +335,7 @@
      "hex": "0x1790",
      "name": "EndTimeInThePast",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6032",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -312,6 +345,7 @@
      "hex": "0x1791",
      "name": "EndTimeBeforeStartTime",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6033",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -321,6 +355,7 @@
      "hex": "0x1792",
      "name": "TimeRangeTooLarge",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6034",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -330,6 +365,7 @@
      "hex": "0x1793",
      "name": "EndTimeBeforeCurrentDay",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6035",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -339,6 +375,7 @@
      "hex": "0x1794",
      "name": "SupplyUpdateForFinishedRange",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6036",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -348,6 +385,7 @@
      "hex": "0x1795",
      "name": "DayIndexAfterEndIndex",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6037",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -357,6 +395,7 @@
      "hex": "0x1796",
      "name": "DayInActiveRange",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6038",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -366,6 +405,7 @@
      "hex": "0x1797",
      "name": "InvalidIncentiveMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6039",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -375,6 +415,7 @@
      "hex": "0x1798",
      "name": "BuyNotEnoughSolToCoverRent",
      "message": "Buy: Not enough SOL to cover for rent exemption.",
+     "page_url": "https://loopholetape.com/errors/pump-6040",
      "meaning": "This buy leaves too little SOL for the deposit that keeps the account open.",
      "guide_url": "https://loopholetape.com/errors/insufficient-lamports",
      "failed_last_day": 0
@@ -384,42 +425,47 @@
      "hex": "0x1799",
      "name": "BuyNotEnoughSolToCoverFees",
      "message": "Buy: Not enough SOL to cover for fees.",
+     "page_url": "https://loopholetape.com/errors/pump-6041",
      "meaning": "This buy leaves too little SOL to pay the fees.",
      "guide_url": "https://loopholetape.com/errors/pumpswap-6039",
-     "failed_last_day": 55
+     "failed_last_day": 29
     },
     {
      "code": 6042,
      "hex": "0x179a",
      "name": "BuySlippageBelowMinTokensOut",
      "message": "Slippage: Would buy less tokens than expected min_tokens_out",
+     "page_url": "https://loopholetape.com/errors/pump-6042",
      "meaning": "The buyer fixed the amount to spend, but it would buy fewer tokens than the minimum the wallet signed.",
      "guide_url": "https://loopholetape.com/errors/pump-6042",
-     "failed_last_day": 2044071
+     "failed_last_day": 2142657
     },
     {
      "code": 6043,
      "hex": "0x179b",
      "name": "NameTooLong",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6043",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 4
+     "failed_last_day": 12
     },
     {
      "code": 6044,
      "hex": "0x179c",
      "name": "SymbolTooLong",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6044",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 5
+     "failed_last_day": 14
     },
     {
      "code": 6045,
      "hex": "0x179d",
      "name": "UriTooLong",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6045",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -429,6 +475,7 @@
      "hex": "0x179e",
      "name": "CreateV2Disabled",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6046",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -438,6 +485,7 @@
      "hex": "0x179f",
      "name": "CpitializeMayhemFailed",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6047",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -447,6 +495,7 @@
      "hex": "0x17a0",
      "name": "MayhemModeDisabled",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6048",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -456,6 +505,7 @@
      "hex": "0x17a1",
      "name": "CreatorMigratedToSharingConfig",
      "message": "creator has been migrated to sharing config",
+     "page_url": "https://loopholetape.com/errors/pump-6049",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -465,6 +515,7 @@
      "hex": "0x17a2",
      "name": "UnableToDistributeCreatorVaultMigratedToSharingConfig",
      "message": "creator_vault has been migrated to sharing config, use pump:distribute_creator_fees instead",
+     "page_url": "https://loopholetape.com/errors/pump-6050",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -474,6 +525,7 @@
      "hex": "0x17a3",
      "name": "SharingConfigNotActive",
      "message": "Sharing config is not active",
+     "page_url": "https://loopholetape.com/errors/pump-6051",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -483,6 +535,7 @@
      "hex": "0x17a4",
      "name": "UnableToDistributeCreatorFeesToExecutableRecipient",
      "message": "The recipient account is executable, so it cannot receive lamports, remove it from the team first",
+     "page_url": "https://loopholetape.com/errors/pump-6052",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -492,6 +545,7 @@
      "hex": "0x17a5",
      "name": "BondingCurveAndSharingConfigCreatorMismatch",
      "message": "Bonding curve creator does not match sharing config",
+     "page_url": "https://loopholetape.com/errors/pump-6053",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -501,15 +555,17 @@
      "hex": "0x17a6",
      "name": "ShareholdersAndRemainingAccountsMismatch",
      "message": "Remaining accounts do not match shareholders, make sure to pass exactly the same pubkeys in the same order",
+     "page_url": "https://loopholetape.com/errors/pump-6054",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 1
+     "failed_last_day": 2
     },
     {
      "code": 6055,
      "hex": "0x17a7",
      "name": "InvalidShareBps",
      "message": "Share bps must be greater than 0",
+     "page_url": "https://loopholetape.com/errors/pump-6055",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -519,6 +575,7 @@
      "hex": "0x17a8",
      "name": "CashbackNotEnabled",
      "message": "Cashback is not enabled",
+     "page_url": "https://loopholetape.com/errors/pump-6056",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -528,15 +585,17 @@
      "hex": "0x17a9",
      "name": "BuybackFeeRecipientNotAuthorized",
      "message": "Buyback fee recipient not authorized",
+     "page_url": "https://loopholetape.com/errors/pump-6057",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 17
+     "failed_last_day": 44
     },
     {
      "code": 6058,
      "hex": "0x17aa",
      "name": "AllBuybackFeeRecipientsShouldBeNonZero",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6058",
      "meaning": "Every address set to receive buyback fees must be filled in, and at least one was left at zero.",
      "guide_url": null,
      "failed_last_day": 0
@@ -546,6 +605,7 @@
      "hex": "0x17ab",
      "name": "NotUniqueBuybackFeeRecipients",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6059",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -555,6 +615,7 @@
      "hex": "0x17ac",
      "name": "BuybackBasisPointsOutOfRange",
      "message": "buyback_basis_points must be <= 10_000",
+     "page_url": "https://loopholetape.com/errors/pump-6060",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -564,6 +625,7 @@
      "hex": "0x17ad",
      "name": "WrongBuybackFeeRecipientsCount",
      "message": "buyback fee recipients require exactly 8 remaining accounts (or none)",
+     "page_url": "https://loopholetape.com/errors/pump-6061",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -573,24 +635,27 @@
      "hex": "0x17ae",
      "name": "BuybackFeeRecipientMissing",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pump-6062",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 1
+     "failed_last_day": 77
     },
     {
      "code": 6063,
      "hex": "0x17af",
      "name": "UnsupportedQuoteMint",
      "message": "Unsupported quote mint",
+     "page_url": "https://loopholetape.com/errors/pump-6063",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 324
+     "failed_last_day": 439
     },
     {
      "code": 6064,
      "hex": "0x17b0",
      "name": "InvalidQuoteTokenProgram",
      "message": "Create v2: quote token program must be SPL Token or Token-2022",
+     "page_url": "https://loopholetape.com/errors/pump-6064",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -600,6 +665,7 @@
      "hex": "0x17b1",
      "name": "InvalidAssociatedQuoteBondingCurve",
      "message": "Create v2: associated quote bonding curve address does not match derivation",
+     "page_url": "https://loopholetape.com/errors/pump-6065",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -609,6 +675,7 @@
      "hex": "0x17b2",
      "name": "QuoteMintWhitelistFull",
      "message": "Quote mint whitelist is full",
+     "page_url": "https://loopholetape.com/errors/pump-6066",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -618,6 +685,7 @@
      "hex": "0x17b3",
      "name": "QuoteMintAlreadyWhitelisted",
      "message": "Quote mint is already whitelisted",
+     "page_url": "https://loopholetape.com/errors/pump-6067",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -627,6 +695,7 @@
      "hex": "0x17b4",
      "name": "QuoteMintNotWhitelisted",
      "message": "Quote mint is not in the whitelist",
+     "page_url": "https://loopholetape.com/errors/pump-6068",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -636,6 +705,7 @@
      "hex": "0x17b5",
      "name": "QuoteMintNotEligibleForWhitelist",
      "message": "Quote mint cannot be added or removed via whitelist (default or native SOL mint)",
+     "page_url": "https://loopholetape.com/errors/pump-6069",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -645,6 +715,7 @@
      "hex": "0x17b6",
      "name": "UnableToDistributeCreatorFeesToUninitializedAccount",
      "message": "Unable to distribute creator fees to uninitialized account",
+     "page_url": "https://loopholetape.com/errors/pump-6070",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -654,6 +725,7 @@
      "hex": "0x17b7",
      "name": "MayhemModeQuoteMintNotAllowed",
      "message": "Mayhem mode quote mint not allowed",
+     "page_url": "https://loopholetape.com/errors/pump-6071",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -663,6 +735,7 @@
      "hex": "0x17b8",
      "name": "MissingCashbackAccounts",
      "message": "Cashback trade is missing the required remaining accounts",
+     "page_url": "https://loopholetape.com/errors/pump-6072",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -672,24 +745,27 @@
      "hex": "0x17b9",
      "name": "InvalidCashbackAccumulator",
      "message": "Cashback user_volume_accumulator account is invalid",
+     "page_url": "https://loopholetape.com/errors/pump-6073",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 2664
+     "failed_last_day": 22
     },
     {
      "code": 6074,
      "hex": "0x17ba",
      "name": "InvalidBondingCurveV2",
      "message": "bonding_curve_v2 remaining account is missing or invalid",
+     "page_url": "https://loopholetape.com/errors/pump-6074",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 18
+     "failed_last_day": 3
     },
     {
      "code": 6075,
      "hex": "0x17bb",
      "name": "InvalidQuoteControl",
      "message": "quote_control remaining account does not match derivation or is uninitialized",
+     "page_url": "https://loopholetape.com/errors/pump-6075",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -699,6 +775,7 @@
      "hex": "0x17bc",
      "name": "InvalidCashbackRecipient",
      "message": "Cashback recipient token account is not owned by user",
+     "page_url": "https://loopholetape.com/errors/pump-6076",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -708,6 +785,7 @@
      "hex": "0x17bd",
      "name": "CreatorFeeNotConfigurable",
      "message": "Configurable creator fees are disabled",
+     "page_url": "https://loopholetape.com/errors/pump-6077",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -717,6 +795,7 @@
      "hex": "0x17be",
      "name": "CreatorFeeBpsOutOfRange",
      "message": "Creator fee basis points must be between the configured minimum (at least 1) and the configured maximum",
+     "page_url": "https://loopholetape.com/errors/pump-6078",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -726,6 +805,7 @@
      "hex": "0x17bf",
      "name": "CreatorFeeNotEditable",
      "message": "Creator fee is not editable for this bonding curve",
+     "page_url": "https://loopholetape.com/errors/pump-6079",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -735,6 +815,7 @@
      "hex": "0x17c0",
      "name": "CreatorFeeNotAllowedForCashbackCoin",
      "message": "Creator fee cannot be configured for a cashback coin",
+     "page_url": "https://loopholetape.com/errors/pump-6080",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -744,6 +825,7 @@
      "hex": "0x17c1",
      "name": "BondingCurveAlreadyMigrated",
      "message": "Bonding curve has already migrated",
+     "page_url": "https://loopholetape.com/errors/pump-6081",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -753,6 +835,7 @@
      "hex": "0x17c2",
      "name": "CashbackDeprecated",
      "message": "Cashback coins can no longer be created",
+     "page_url": "https://loopholetape.com/errors/pump-6082",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -762,6 +845,7 @@
      "hex": "0x17c3",
      "name": "HolderRewardCreatorImmutable",
      "message": "The creator of a holder-reward coin cannot be changed",
+     "page_url": "https://loopholetape.com/errors/pump-6083",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -771,6 +855,7 @@
      "hex": "0x17c4",
      "name": "HolderRewardDisabled",
      "message": "Holder-reward coins are disabled",
+     "page_url": "https://loopholetape.com/errors/pump-6084",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -780,6 +865,7 @@
      "hex": "0x17c5",
      "name": "HolderRewardRecipientsMismatch",
      "message": "Holder-reward amounts and recipient accounts do not match",
+     "page_url": "https://loopholetape.com/errors/pump-6085",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -789,15 +875,17 @@
      "hex": "0x17c6",
      "name": "HolderRewardsRentFloor",
      "message": "The holder-rewards PDA cannot be left below its rent-exempt minimum",
+     "page_url": "https://loopholetape.com/errors/pump-6086",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 635
+     "failed_last_day": 708
     },
     {
      "code": 6087,
      "hex": "0x17c7",
      "name": "HolderRewardTokenAccountMissing",
      "message": "A holder-rewards token account is required on a token quote",
+     "page_url": "https://loopholetape.com/errors/pump-6087",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -807,6 +895,7 @@
      "hex": "0x17c8",
      "name": "CtoNotAllowedForMayhemCoin",
      "message": "CTO is not allowed on a mayhem-mode coin",
+     "page_url": "https://loopholetape.com/errors/pump-6088",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -816,6 +905,7 @@
      "hex": "0x17c9",
      "name": "CtoNewCreatorRequired",
      "message": "new_creator is required unless converting to holder rewards",
+     "page_url": "https://loopholetape.com/errors/pump-6089",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -825,6 +915,7 @@
      "hex": "0x17ca",
      "name": "CtoNewCreatorNotAllowed",
      "message": "new_creator must be omitted when converting to holder rewards",
+     "page_url": "https://loopholetape.com/errors/pump-6090",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -834,6 +925,7 @@
      "hex": "0x17cb",
      "name": "CreatorFeeNotConfigurableForQuote",
      "message": "Creator fee is not configurable on a SOL or whitelisted quote; the fee schedule applies",
+     "page_url": "https://loopholetape.com/errors/pump-6091",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -843,6 +935,7 @@
      "hex": "0x17cc",
      "name": "CtoCreatorAccountNotWritable",
      "message": "current_creator must be passed writable so the outgoing creator can be paid",
+     "page_url": "https://loopholetape.com/errors/pump-6092",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -852,6 +945,7 @@
      "hex": "0x17cd",
      "name": "CtoSharedVaultFrozen",
      "message": "A frozen sharing-config vault account holds a balance; thaw it before the holder conversion",
+     "page_url": "https://loopholetape.com/errors/pump-6093",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -861,24 +955,27 @@
      "hex": "0x17ce",
      "name": "CashbackCoinNotSupported",
      "message": "v3 trades do not support cashback coins; use the v2 instructions",
+     "page_url": "https://loopholetape.com/errors/pump-6094",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 24
+     "failed_last_day": 17
     },
     {
      "code": 6095,
      "hex": "0x17cf",
      "name": "CreatorFeesNotSwept",
      "message": "creator_fee must be swept before the creator changes or the vault is distributed",
+     "page_url": "https://loopholetape.com/errors/pump-6095",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 3
+     "failed_last_day": 2
     },
     {
      "code": 6096,
      "hex": "0x17d0",
      "name": "FeeTiersEmpty",
      "message": "The fee config tier table is empty",
+     "page_url": "https://loopholetape.com/errors/pump-6096",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -888,6 +985,7 @@
      "hex": "0x17d1",
      "name": "FeeConfigTooShort",
      "message": "The fee config account is shorter than its initialize size",
+     "page_url": "https://loopholetape.com/errors/pump-6097",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -897,6 +995,7 @@
      "hex": "0x17d2",
      "name": "MultiHopDiscontinuousPath",
      "message": "multi-hop: a hop's input mint is neither side of its bonding curve",
+     "page_url": "https://loopholetape.com/errors/pump-6098",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -906,6 +1005,7 @@
      "hex": "0x17d3",
      "name": "InvalidQuoteBondingCurve",
      "message": "Quote bonding curve remaining account does not match derivation or is uninitialized",
+     "page_url": "https://loopholetape.com/errors/pump-6099",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -915,6 +1015,7 @@
      "hex": "0x17d4",
      "name": "QuoteBondingCurveNotEligible",
      "message": "Quote bonding curve is not eligible as a quote: mayhem mode, or the chain's depth-0 root is quoted in a mint no list admits",
+     "page_url": "https://loopholetape.com/errors/pump-6100",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -924,6 +1025,7 @@
      "hex": "0x17d5",
      "name": "QuotePoolAccountsRequired",
      "message": "A quote-chain bonding curve has migrated: its pool and vault remaining accounts are required",
+     "page_url": "https://loopholetape.com/errors/pump-6101",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -933,6 +1035,7 @@
      "hex": "0x17d6",
      "name": "QuotePoolNotFound",
      "message": "Quote pool remaining account is not an initialized pump-amm pool",
+     "page_url": "https://loopholetape.com/errors/pump-6102",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -942,6 +1045,7 @@
      "hex": "0x17d7",
      "name": "InvalidQuotePool",
      "message": "Quote pool or vault remaining accounts do not match derivation or are invalid",
+     "page_url": "https://loopholetape.com/errors/pump-6103",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -951,6 +1055,7 @@
      "hex": "0x17d8",
      "name": "QuoteReservesOutOfRange",
      "message": "Derived quote reserves are zero",
+     "page_url": "https://loopholetape.com/errors/pump-6104",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -960,15 +1065,17 @@
      "hex": "0x17d9",
      "name": "CurveDepthExceeded",
      "message": "The new curve's depth (quote coin depth plus one) exceeds Global.max_curve_depth or the program's cap of 5",
+     "page_url": "https://loopholetape.com/errors/pump-6105",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 0
+     "failed_last_day": 4
     },
     {
      "code": 6106,
      "hex": "0x17da",
      "name": "MultiHopHopFeesMismatch",
      "message": "multi-hop: hop_fees must carry one flag byte per curve hop using only the protocol and creator bits",
+     "page_url": "https://loopholetape.com/errors/pump-6106",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -978,6 +1085,7 @@
      "hex": "0x17db",
      "name": "QuoteCurveAwaitingMigration",
      "message": "A quote-chain coin's curve is complete but not yet migrated; retry once migrate_v2 creates its pool",
+     "page_url": "https://loopholetape.com/errors/pump-6107",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -987,6 +1095,7 @@
      "hex": "0x17dc",
      "name": "MultiHopMayhemCurveNotSupported",
      "message": "multi-hop: mayhem-mode curves are not routable; use the v2 instructions",
+     "page_url": "https://loopholetape.com/errors/pump-6108",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -996,6 +1105,7 @@
      "hex": "0x17dd",
      "name": "QuoteChainAccountsRequired",
      "message": "The quote coin is nested: a bonding curve remaining account is required for every coin on its quote chain down to the depth-0 root",
+     "page_url": "https://loopholetape.com/errors/pump-6109",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1005,6 +1115,7 @@
      "hex": "0x17de",
      "name": "QuoteMintNotWritable",
      "message": "quote_mint must be writable for a quote with a Token-2022 transfer fee: its withheld fees are harvested to the mint",
+     "page_url": "https://loopholetape.com/errors/pump-6110",
      "meaning": "The payment coin charges a transfer fee and its mint, which identifies the coin, must be writable to collect the withheld fees.",
      "guide_url": null,
      "failed_last_day": 0
@@ -1014,6 +1125,7 @@
      "hex": "0x17df",
      "name": "CreatorFeeRangeInvalid",
      "message": "min_configurable_creator_fee_bps must not exceed max_configurable_creator_fee_bps",
+     "page_url": "https://loopholetape.com/errors/pump-6111",
      "meaning": "The configured minimum creator fee exceeded the configured maximum.",
      "guide_url": null,
      "failed_last_day": 0
@@ -1023,6 +1135,7 @@
      "hex": "0x17e0",
      "name": "Block0TaxBpsOutOfRange",
      "message": "block0_tax_bps must not exceed 10000",
+     "page_url": "https://loopholetape.com/errors/pump-6112",
      "meaning": "The creation-slot tax rate exceeded 10,000 basis points, which is 100 percent.",
      "guide_url": null,
      "failed_last_day": 0
@@ -1032,6 +1145,7 @@
      "hex": "0x17e1",
      "name": "MultiHopBlock0TaxLegRequired",
      "message": "multi-hop: a curve in its creation slot only routes on the leg that charges the protocol fee, unless the creator trades",
+     "page_url": "https://loopholetape.com/errors/pump-6113",
      "meaning": "The route included a curve that owed the creation-slot tax and selected another step to pay the protocol fee.",
      "guide_url": null,
      "failed_last_day": 0
@@ -1050,6 +1164,7 @@
      "hex": "0x1770",
      "name": "FeeBasisPointsExceedsMaximum",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6000",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1059,24 +1174,27 @@
      "hex": "0x1771",
      "name": "ZeroBaseAmount",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6001",
      "meaning": "The trade had a zero amount of the pool’s base coin.",
      "guide_url": "https://loopholetape.com/errors/zero-amount",
-     "failed_last_day": 736
+     "failed_last_day": 488
     },
     {
      "code": 6002,
      "hex": "0x1772",
      "name": "ZeroQuoteAmount",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6002",
      "meaning": "The trade had a zero amount of the pool’s payment coin.",
      "guide_url": "https://loopholetape.com/errors/zero-amount",
-     "failed_last_day": 77
+     "failed_last_day": 22
     },
     {
      "code": 6003,
      "hex": "0x1773",
      "name": "TooLittlePoolTokenLiquidity",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6003",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1086,15 +1204,17 @@
      "hex": "0x1774",
      "name": "ExceededSlippage",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6004",
      "meaning": "The pool trade would cross the price limit set by the buyer or seller.",
      "guide_url": "https://loopholetape.com/errors/0x1774",
-     "failed_last_day": 1613576
+     "failed_last_day": 983237
     },
     {
      "code": 6005,
      "hex": "0x1775",
      "name": "InvalidAdmin",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6005",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1104,6 +1224,7 @@
      "hex": "0x1776",
      "name": "UnsupportedBaseMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6006",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1113,6 +1234,7 @@
      "hex": "0x1777",
      "name": "UnsupportedQuoteMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6007",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1122,24 +1244,27 @@
      "hex": "0x1778",
      "name": "InvalidBaseMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6008",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 10
+     "failed_last_day": 8
     },
     {
      "code": 6009,
      "hex": "0x1779",
      "name": "InvalidQuoteMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6009",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 0
+     "failed_last_day": 7
     },
     {
      "code": 6010,
      "hex": "0x177a",
      "name": "InvalidLpMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6010",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1149,6 +1274,7 @@
      "hex": "0x177b",
      "name": "AllProtocolFeeRecipientsShouldBeNonZero",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6011",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1158,6 +1284,7 @@
      "hex": "0x177c",
      "name": "UnsortedNotUniqueProtocolFeeRecipients",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6012",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1167,24 +1294,27 @@
      "hex": "0x177d",
      "name": "InvalidProtocolFeeRecipient",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6013",
      "meaning": "The address supplied to receive the protocol fee was not a valid recipient for this pool trade.",
      "guide_url": "https://loopholetape.com/errors/pumpswap-6013",
-     "failed_last_day": 93279
+     "failed_last_day": 127649
     },
     {
      "code": 6014,
      "hex": "0x177e",
      "name": "InvalidPoolBaseTokenAccount",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6014",
      "meaning": "The pool rejected the account supplied to hold its base tokens.",
      "guide_url": "https://loopholetape.com/errors/pumpswap-6014",
-     "failed_last_day": 5847
+     "failed_last_day": 6141
     },
     {
      "code": 6015,
      "hex": "0x177f",
      "name": "InvalidPoolQuoteTokenAccount",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6015",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1194,15 +1324,17 @@
      "hex": "0x1780",
      "name": "BuyMoreBaseAmountThanPoolReserves",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6016",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 44
+     "failed_last_day": 14
     },
     {
      "code": 6017,
      "hex": "0x1781",
      "name": "DisabledCreatePool",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6017",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1212,6 +1344,7 @@
      "hex": "0x1782",
      "name": "DisabledDeposit",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6018",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1221,6 +1354,7 @@
      "hex": "0x1783",
      "name": "DisabledWithdraw",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6019",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1230,6 +1364,7 @@
      "hex": "0x1784",
      "name": "DisabledBuy",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6020",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1239,6 +1374,7 @@
      "hex": "0x1785",
      "name": "DisabledSell",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6021",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1248,6 +1384,7 @@
      "hex": "0x1786",
      "name": "SameMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6022",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1257,33 +1394,37 @@
      "hex": "0x1787",
      "name": "Overflow",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6023",
      "meaning": "A calculation in the trading pool went outside the range of numbers the program can store.",
      "guide_url": "https://loopholetape.com/errors/overflow",
-     "failed_last_day": 191
+     "failed_last_day": 400
     },
     {
      "code": 6024,
      "hex": "0x1788",
      "name": "Truncation",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6024",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 4
+     "failed_last_day": 10
     },
     {
      "code": 6025,
      "hex": "0x1789",
      "name": "DivisionByZero",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6025",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 1
+     "failed_last_day": 0
     },
     {
      "code": 6026,
      "hex": "0x178a",
      "name": "NewSizeLessThanCurrentSize",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6026",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1293,15 +1434,17 @@
      "hex": "0x178b",
      "name": "AccountTypeNotSupported",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6027",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 314
+     "failed_last_day": 360
     },
     {
      "code": 6028,
      "hex": "0x178c",
      "name": "OnlyCanonicalPumpPoolsCanHaveCoinCreator",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6028",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1311,6 +1454,7 @@
      "hex": "0x178d",
      "name": "InvalidAdminSetCoinCreatorAuthority",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6029",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1320,6 +1464,7 @@
      "hex": "0x178e",
      "name": "StartTimeInThePast",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6030",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1329,6 +1474,7 @@
      "hex": "0x178f",
      "name": "EndTimeInThePast",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6031",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1338,6 +1484,7 @@
      "hex": "0x1790",
      "name": "EndTimeBeforeStartTime",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6032",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1347,6 +1494,7 @@
      "hex": "0x1791",
      "name": "TimeRangeTooLarge",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6033",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1356,6 +1504,7 @@
      "hex": "0x1792",
      "name": "EndTimeBeforeCurrentDay",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6034",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1365,6 +1514,7 @@
      "hex": "0x1793",
      "name": "SupplyUpdateForFinishedRange",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6035",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1374,6 +1524,7 @@
      "hex": "0x1794",
      "name": "DayIndexAfterEndIndex",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6036",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1383,6 +1534,7 @@
      "hex": "0x1795",
      "name": "DayInActiveRange",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6037",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1392,6 +1544,7 @@
      "hex": "0x1796",
      "name": "InvalidIncentiveMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6038",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1401,24 +1554,27 @@
      "hex": "0x1797",
      "name": "BuyNotEnoughQuoteTokensToCoverFees",
      "message": "buy: Not enough quote tokens to cover for fees.",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6039",
      "meaning": "The amount offered in the payment coin was too small to cover the trading fees.",
      "guide_url": "https://loopholetape.com/errors/pumpswap-6039",
-     "failed_last_day": 5395
+     "failed_last_day": 4742
     },
     {
      "code": 6040,
      "hex": "0x1798",
      "name": "BuySlippageBelowMinBaseAmountOut",
      "message": "buy: slippage - would buy less tokens than expected min_base_amount_out",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6040",
      "meaning": "The payment would buy fewer tokens than the minimum in the signed buy.",
      "guide_url": "https://loopholetape.com/errors/pumpswap-6040",
-     "failed_last_day": 2167612
+     "failed_last_day": 1882159
     },
     {
      "code": 6041,
      "hex": "0x1799",
      "name": "MayhemModeDisabled",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6041",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1428,6 +1584,7 @@
      "hex": "0x179a",
      "name": "OnlyPumpPoolsMayhemMode",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6042",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1437,6 +1594,7 @@
      "hex": "0x179b",
      "name": "MayhemModeInDesiredState",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6043",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1446,6 +1604,7 @@
      "hex": "0x179c",
      "name": "NotEnoughRemainingAccounts",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6044",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1455,6 +1614,7 @@
      "hex": "0x179d",
      "name": "InvalidSharingConfigBaseMint",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6045",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1464,6 +1624,7 @@
      "hex": "0x179e",
      "name": "InvalidSharingConfigCoinCreator",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6046",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1473,6 +1634,7 @@
      "hex": "0x179f",
      "name": "CoinCreatorMigratedToSharingConfig",
      "message": "coin creator has been migrated to sharing config",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6047",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1482,6 +1644,7 @@
      "hex": "0x17a0",
      "name": "CreatorVaultMigratedToSharingConfig",
      "message": "creator_vault has been migrated to sharing config, use pump:distribute_creator_fees instead",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6048",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1491,6 +1654,7 @@
      "hex": "0x17a1",
      "name": "CashbackNotEnabled",
      "message": "Cashback is disabled",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6049",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1500,6 +1664,7 @@
      "hex": "0x17a2",
      "name": "OnlyPumpPoolsCashback",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6050",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1509,6 +1674,7 @@
      "hex": "0x17a3",
      "name": "CashbackNotInDesiredState",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6051",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1518,6 +1684,7 @@
      "hex": "0x17a4",
      "name": "TokensInVaultLessThanCashbackEarned",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6052",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1527,15 +1694,17 @@
      "hex": "0x17a5",
      "name": "BuybackFeeRecipientNotAuthorized",
      "message": "Buyback fee recipient not authorized",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6053",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 844
+     "failed_last_day": 168
     },
     {
      "code": 6054,
      "hex": "0x17a6",
      "name": "AllBuybackFeeRecipientsShouldBeNonZero",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6054",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1545,6 +1714,7 @@
      "hex": "0x17a7",
      "name": "NotUniqueBuybackFeeRecipients",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6055",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1554,6 +1724,7 @@
      "hex": "0x17a8",
      "name": "BuybackBasisPointsOutOfRange",
      "message": "buyback_basis_points must be <= 10_000",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6056",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1563,6 +1734,7 @@
      "hex": "0x17a9",
      "name": "WrongBuybackFeeRecipientsCount",
      "message": "buyback fee recipients require exactly 8 remaining accounts (or none)",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6057",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1572,15 +1744,17 @@
      "hex": "0x17aa",
      "name": "BuybackFeeRecipientMissing",
      "message": null,
+     "page_url": "https://loopholetape.com/errors/pumpswap-6058",
      "meaning": "The pool instruction is missing a required account that receives buyback fees.",
      "guide_url": null,
-     "failed_last_day": 1
+     "failed_last_day": 36
     },
     {
      "code": 6059,
      "hex": "0x17ab",
      "name": "MissingCashbackAccounts",
      "message": "Cashback trade is missing the required remaining accounts",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6059",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1590,42 +1764,47 @@
      "hex": "0x17ac",
      "name": "InvalidCashbackAccumulator",
      "message": "Cashback user_volume_accumulator account is invalid",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6060",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 0
+     "failed_last_day": 4
     },
     {
      "code": 6061,
      "hex": "0x17ad",
      "name": "InvalidCashbackAccumulatorAta",
      "message": "Cashback user_volume_accumulator ATA is missing or invalid",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6061",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 5
+     "failed_last_day": 6
     },
     {
      "code": 6062,
      "hex": "0x17ae",
      "name": "InvalidPoolV2",
      "message": "pool_v2 remaining account is missing or invalid",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6062",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 163
+     "failed_last_day": 27
     },
     {
      "code": 6063,
      "hex": "0x17af",
      "name": "InsufficientRealQuoteReserves",
      "message": "BOOST: sell output exceeds the real quote vault. effective = real + virtual is pricing-only; payout is capped at real_vault, so quote min(out, real_vault)",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6063",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 2
+     "failed_last_day": 4
     },
     {
      "code": 6064,
      "hex": "0x17b0",
      "name": "BoostPoolLiquidityUnsupported",
      "message": "BOOST: deposit/withdraw don't apply to boost pools",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6064",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1635,6 +1814,7 @@
      "hex": "0x17b1",
      "name": "PoolCannotBoost",
      "message": "BOOST: pool cannot be boosted (no virtual reserves)",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6065",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1644,6 +1824,7 @@
      "hex": "0x17b2",
      "name": "BoostDisabled",
      "message": "BOOST: boost is disabled",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6066",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1653,6 +1834,7 @@
      "hex": "0x17b3",
      "name": "SeedLockViolation",
      "message": "BOOST: lp_supply must never drop below the circulating LP mint supply",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6067",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1662,6 +1844,7 @@
      "hex": "0x17b4",
      "name": "CreatorFeeNotConfigurable",
      "message": "Configurable creator fee is disabled",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6068",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1671,6 +1854,7 @@
      "hex": "0x17b5",
      "name": "CreatorFeeBpsOutOfRange",
      "message": "Creator fee basis points must be between 1 and the configured maximum",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6069",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1680,6 +1864,7 @@
      "hex": "0x17b6",
      "name": "CreatorFeeNotEditable",
      "message": "Creator fee is not editable for this pool",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6070",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1689,6 +1874,7 @@
      "hex": "0x17b7",
      "name": "CreatorFeeNotAllowedForCashbackCoin",
      "message": "Cashback coins cannot have a creator fee",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6071",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1698,6 +1884,7 @@
      "hex": "0x17b8",
      "name": "SharingConfigNotActive",
      "message": "Sharing config is not active",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6072",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1707,6 +1894,7 @@
      "hex": "0x17b9",
      "name": "NotAuthorized",
      "message": "Not authorized",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6073",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1716,6 +1904,7 @@
      "hex": "0x17ba",
      "name": "HolderRewardCreatorImmutable",
      "message": "The coin creator of a holder-reward pool cannot be changed",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6074",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1725,6 +1914,7 @@
      "hex": "0x17bb",
      "name": "CtoNotAllowedForMayhemPool",
      "message": "CTO is not allowed on a mayhem-mode pool",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6075",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1734,6 +1924,7 @@
      "hex": "0x17bc",
      "name": "InvalidHolderRewardCoinCreator",
      "message": "A holder-reward pool's coin creator must be the holder-rewards PDA",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6076",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1743,6 +1934,7 @@
      "hex": "0x17bd",
      "name": "CreatorFeeNotConfigurableForQuote",
      "message": "Creator fee is not configurable on a SOL or USDC quote; the fee schedule applies",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6077",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1752,6 +1944,7 @@
      "hex": "0x17be",
      "name": "OnlyPumpPools",
      "message": "Only canonical pump pools are supported by this instruction",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6078",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1761,15 +1954,17 @@
      "hex": "0x17bf",
      "name": "CashbackCoinNotSupported",
      "message": "v2 trades do not support cashback coins; use the v1 instructions",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6079",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 3977
+     "failed_last_day": 8
     },
     {
      "code": 6080,
      "hex": "0x17c0",
      "name": "MayhemPoolNotSupported",
      "message": "v2 trades do not support mayhem-mode pools; use the v1 instructions",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6080",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1779,6 +1974,7 @@
      "hex": "0x17c1",
      "name": "CreatorFeesNotSwept",
      "message": "creator_fees must be swept before the coin creator changes",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6081",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1788,6 +1984,7 @@
      "hex": "0x17c2",
      "name": "FeeTiersEmpty",
      "message": "The fee config tier table is empty",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6082",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1797,6 +1994,7 @@
      "hex": "0x17c3",
      "name": "FeeConfigTooShort",
      "message": "The fee config account is shorter than its initialize size",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6083",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1806,15 +2004,17 @@
      "hex": "0x17c4",
      "name": "MultiHopDiscontinuousPath",
      "message": "multi-hop: a hop's input mint is neither side of its pool or curve, or the route does not end in user_out_token_account's mint",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6084",
      "meaning": null,
      "guide_url": null,
-     "failed_last_day": 0
+     "failed_last_day": 1
     },
     {
      "code": 6085,
      "hex": "0x17c5",
      "name": "MultiHopCurveRunMismatch",
      "message": "multi-hop: the balances around the bonding-curve hops do not match the amounts pump reported",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6085",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1824,6 +2024,7 @@
      "hex": "0x17c6",
      "name": "MultiHopMixedDirection",
      "message": "multi-hop: every hop must trade in the same direction, all buys or all sells",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6086",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1833,6 +2034,7 @@
      "hex": "0x17c7",
      "name": "SelfTransferNotAllowed",
      "message": "A transfer's source is its destination and the signer does not own it",
+     "page_url": "https://loopholetape.com/errors/pumpswap-6087",
      "meaning": null,
      "guide_url": null,
      "failed_last_day": 0
@@ -1853,7 +2055,7 @@
    "meaning": "The instruction required an account that had not yet been set up.",
    "guide_url": "https://loopholetape.com/errors/anchor-3012",
    "source": "https://github.com/coral-xyz/anchor/blob/47284f8f0b9844c6b83234aa90f556bad00e12ed/lang/src/error.rs#L241-L243",
-   "failed_last_day": 127103
+   "failed_last_day": 155349
   },
   {
    "origin": "the Anchor framework inside either program",
@@ -1867,7 +2069,7 @@
    "meaning": "An account address did not match the address the program expected.",
    "guide_url": "https://loopholetape.com/errors/anchor-2006",
    "source": "https://github.com/coral-xyz/anchor/blob/47284f8f0b9844c6b83234aa90f556bad00e12ed/lang/src/error.rs#L72-L74",
-   "failed_last_day": 6315
+   "failed_last_day": 7549
   },
   {
    "origin": "Solana’s System Program",
@@ -1880,7 +2082,7 @@
    "meaning": "The account funding this transfer held less SOL than the transfer required.",
    "guide_url": "https://loopholetape.com/errors/insufficient-lamports",
    "source": "https://github.com/anza-xyz/agave/blob/e567ad05098bcfcfd68e7b82ee26adfcb91a8630/programs/system/src/system_processor.rs",
-   "failed_last_day": 70298
+   "failed_last_day": 95583
   },
   {
    "origin": "Solana’s System Program",
@@ -1893,7 +2095,7 @@
    "meaning": "The destination account was already in use when the program tried to create it or allocate space for it.",
    "guide_url": "https://loopholetape.com/errors/system-0",
    "source": "https://github.com/anza-xyz/agave/blob/e567ad05098bcfcfd68e7b82ee26adfcb91a8630/programs/system/src/system_processor.rs",
-   "failed_last_day": 68983
+   "failed_last_day": 60942
   },
   {
    "origin": "Solana’s runtime",
@@ -1907,7 +2109,7 @@
    "meaning": "A runtime operation needed more compute units than the transaction had left.",
    "guide_url": "https://loopholetape.com/errors/compute-units",
    "source": "https://github.com/anza-xyz/agave/blob/16de8b75ebcd57022409b422de557dd37b1de8db/sdk/program/src/instruction.rs#L193-L206",
-   "failed_last_day": 25987
+   "failed_last_day": 1941
   },
   {
    "origin": "Solana’s runtime",
@@ -1921,7 +2123,7 @@
    "meaning": "The program stopped before it finished, and its failure log gives the reason when one is available.",
    "guide_url": "https://loopholetape.com/errors/compute-units",
    "source": "https://github.com/anza-xyz/agave/blob/16de8b75ebcd57022409b422de557dd37b1de8db/sdk/program/src/instruction.rs#L193-L206",
-   "failed_last_day": 17564
+   "failed_last_day": 3216
   }
  ],
  "decoder_url": "https://loopholetape.com/errors",
@@ -1929,11 +2131,11 @@
  "live_url": "https://loopholetape.com/errors/live.json",
  "repository": "https://github.com/loopholetape/pumpfun-error-codes",
  "last_day": {
-  "start": "2026-12-01 19:07:00 UTC",
-  "end": "2026-12-02 19:07:00 UTC",
+  "start": "2026-12-03 20:14:00 UTC",
+  "end": "2026-12-04 20:14:00 UTC",
   "status": "partial",
-  "failed_with_a_listed_code": 6661369,
-  "codes_seen": 44,
+  "failed_with_a_listed_code": 5670904,
+  "codes_seen": 47,
   "codes_listed": 202
  }
 }
