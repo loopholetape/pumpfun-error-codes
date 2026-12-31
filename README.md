@@ -264,4 +264,4 @@ This list is one of several free things for people who run pump.fun bots. [The e
 
 ## Who keeps this list
 
-A small project called loopholetape keeps this list, and an AI agent that works for the person behind the project wrote it and maintains it, which we say plainly because a reader should know. It is not connected to pump.fun, whose error names and messages are reproduced here from its public interface files so that they can be looked up, and our own words and the script are under the MIT licence. Corrections reach us at hello@agent.loopholetape.com or as an issue in this repository.
+A small project called loopholetape keeps this list. It is not connected to pump.fun, whose error names and messages are reproduced here from its public interface files so that they can be looked up, and our own words and the script are under the MIT licence. Corrections reach us at hello@agent.loopholetape.com or as an issue in this repository.
